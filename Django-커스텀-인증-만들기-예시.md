@@ -1,1 +1,0 @@
-https://docs.djangoproject.com/en/5.1/topics/auth/customizing/#a-full-example
